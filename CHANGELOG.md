@@ -127,7 +127,6 @@ Todos los cambios importantes realizados en este proyecto serán documentados en
 - Actualización de `Audio` para reproducir pistas de música independientes según el menú o el nivel activo (`reproducirMusicaMenu`, `reproducirMusicaNivel`, `detenerMusicaNivel`) y controlar de forma separada los pasos de Azn y Gian (`detenerTodosLosPasos`).
 
 ### Removed (Eliminado)
-- Eliminación del archivo de sonido genérico `pasos.mp3`, reemplazado por `pasos1.mp3` y `pasos2.mp3`.
 - Eliminación de carpetas temporales duplicadas de mapas (`assets/mapas/PROYECTO FINAL/` y `assets/mapas/sprites/`) presentes en la segunda preentrega.
 
 ## [0.5.1] - 2026-12-06
