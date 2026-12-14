@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="20" nextobjectid="86">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="21" nextobjectid="86">
  <tileset firstgid="1" name="pared alta" tilewidth="32" tileheight="32" tilecount="1" columns="1">
   <image source="pared alta.png" trans="000000" width="32" height="32"/>
  </tileset>
@@ -53,6 +53,8 @@
  <tileset firstgid="38" source="puerta azul.tsx"/>
  <tileset firstgid="39" source="puerta roja_sql.tsx"/>
  <tileset firstgid="40" source="plataforma_elevatoria_64x32.tsx"/>
+ <tileset firstgid="42" source="puerta cerrada.tsx"/>
+ <tileset firstgid="43" source="../MAPA NIVEL 2/puerta abierta.tsx"/>
  <layer id="3" name="fondo" width="30" height="20">
   <data encoding="csv">
 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
@@ -229,12 +231,12 @@
   <object id="63" name="boton_rojo" x="833.333" y="178.334" width="32" height="13.3333"/>
   <object id="64" name="puerta_azul_hitbox" x="800" y="95.792" width="14.3333" height="95.875"/>
   <object id="65" name="puerta_roja_hitbox" x="832" y="479.917" width="16.3333" height="97.0833"/>
-  <object id="75" name="puerta_final_hitbox" x="864.167" y="513.25" width="64" height="63"/>
-  <object id="76" name="zona_salida" x="864.667" y="514" width="64" height="62.3333"/>
+  <object id="75" name="puerta_final_hitbox" x="864.167" y="479.917" width="64" height="96.3333"/>
+  <object id="76" name="zona_salida" x="864.667" y="481.667" width="64" height="94.6666"/>
   <object id="82" name="ascensor_izq_hitbox" x="193.182" y="397.386" width="61.1364" height="16.2273"/>
   <object id="85" name="ascensor_der_hitbox" x="481.432" y="397.136" width="60.3864" height="16.7273"/>
  </objectgroup>
- <layer id="18" name="puerta_final" width="30" height="20">
+ <layer id="20" name="puerta_final_abierta" width="30" height="20">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -252,8 +254,32 @@
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,28,0,
-0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,30,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="18" name="puerta_final_cerrada" width="30" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
@@ -308,7 +334,7 @@
  </layer>
  <objectgroup id="6" name="colisiones">
   <object id="18" name="piso" type="piso" x="0.140975" y="224.242" width="415.435" height="31.7188"/>
-  <object id="21" name="piso" x="0" y="384.333" width="191.667" height="31"/>
+  <object id="21" name="piso" x="0" y="384.333" width="189.167" height="31"/>
   <object id="22" name="piso" x="320.364" y="384.182" width="95.2727" height="31.6364"/>
   <object id="24" name="piso" x="672.5" y="384.5" width="63.25" height="31.25"/>
   <object id="25" name="piso" x="832.302" y="448.417" width="127.948" height="31.1667"/>
@@ -323,11 +349,9 @@
   <object id="41" name="boton" x="833.629" y="179.186" width="28.9773" height="12.2727"/>
   <object id="42" name="boton" x="640.391" y="561.125" width="31.7337" height="15"/>
   <object id="43" name="boton" x="31.8182" y="369.636" width="32.1818" height="14.5455"/>
-  <object id="45" name="elevador" x="192.932" y="397.023" width="61.1364" height="16.7273"/>
   <object id="48" name="mesa" x="513.182" y="553.409" width="62.0731" height="22.7273"/>
   <object id="49" name="mesa" x="320.5" y="553" width="63.1136" height="22.75"/>
   <object id="50" name="tablero" x="288.182" y="175.273" width="80" height="47.8182"/>
   <object id="79" x="800.065" y="64" width="159.814" height="31.8696"/>
-  <object id="84" name="elevador" x="481.682" y="397.136" width="61.1364" height="16.7273"/>
  </objectgroup>
 </map>
