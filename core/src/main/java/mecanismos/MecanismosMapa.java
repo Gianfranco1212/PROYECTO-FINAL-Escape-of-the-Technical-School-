@@ -123,7 +123,6 @@ public class MecanismosMapa {
             return;
         }
 
-        // Si ya alcanzó la altura de ventilador_final, lo sostiene suavemente sin pasarse del tope
         if (ventiladorFinal != null && hitbox.y >= ventiladorFinal.y) {
             personaje.impulsar(60f);
         } else {
