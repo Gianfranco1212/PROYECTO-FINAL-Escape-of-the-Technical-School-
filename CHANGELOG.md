@@ -216,7 +216,7 @@ Todos los cambios importantes realizados en este proyecto serán documentados en
 ## [0.5.9] - 2026-12-14
 
 ### Added (Añadido)
-- Generación de los paquetes ejecutables finales mediante las tareas de Gradle `:lwjgl3:jarWin` (distribución autocontenida para Windows) y `:lwjgl3:jar` (distribución multiplataforma).
+- Generación del paquete ejecutable final mediante las tareas de Gradle `:lwjgl3:jar` (distribución multiplataforma).
 
 ### Changed (Cambiado)
 - Configuración de las posiciones iniciales de aparición en el Nivel 3 (`ESCENARIO`) en `ScapeTechnicalPrincipal`: Azn en la esquina inferior izquierda (`48f, 65f`) y Gian en la esquina inferior derecha (`880f, 65f`) encerrado detrás de `puerta_verde_rosa`.
