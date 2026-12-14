@@ -1,6 +1,6 @@
 ## Changelog ##
 
-Todos los cambios importantes realizados en este proyecto serán documentados en este archivo.
+Todos los cambios importantes realizados en este proyecto serán documentados en este archivo. 
 
 ## [0.1.0] - 2026-07-02
 
