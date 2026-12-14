@@ -42,7 +42,7 @@
 4. Seleccionar Run As y Java Application.
 
 ## Estado Actual del Proyecto
-Configuración inicial y estructura del proyecto.
+Finalizao
 
 ## Enlace a la Wiki del Proyecto (Propuesta Detallada):
 [Ver la Propuesta Completa del Proyecto aquí](https://github.com/Gianfranco1212/PROYECTO-FINAL-Escape-of-the-Technical-School-/wiki/Propuesta-Formal-de-Proyecto-Final-%E2%80%90-%5BEscape-oh-the-Technical-School%5D)
