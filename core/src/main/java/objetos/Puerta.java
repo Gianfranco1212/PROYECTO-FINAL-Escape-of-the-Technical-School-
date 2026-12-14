@@ -11,13 +11,20 @@ public class Puerta {
     private float desplazamientoActual;
     private float desplazamientoMaximo;
     private float velocidad;
-    private int direccionY; 
+    private int direccionY;
     private boolean temporal;
 
     private float tiempoAbierta;
     private final float DURACION_ABIERTA = 11.0f;
 
-    private int estado;
+    private Estado estado;
+
+    private enum Estado {
+        CERRADA,
+        ABRIENDO,
+        ABIERTA,
+        CERRANDO
+    }
 
     public Puerta(TiledMapTileLayer capa, Rectangle hitbox) {
         this(capa, hitbox, 1, false);
@@ -37,13 +44,13 @@ public class Puerta {
         this.direccionY = direccionY;
         this.temporal = temporal;
         this.tiempoAbierta = 0f;
-        this.estado = 0;
+        this.estado = Estado.CERRADA;
     }
 
     public void activar() {
-        if (estado == 0) {
+        if (estado == Estado.CERRADA) {
             tiempoAbierta = 0f;
-            estado = 1;
+            estado = Estado.ABRIENDO;
         }
     }
 
@@ -52,27 +59,27 @@ public class Puerta {
     }
 
     public void actualizar(float delta, boolean botonPulsado) {
-        if (estado == 1) { 
+        if (estado == Estado.ABRIENDO) {
             desplazamientoActual += velocidad * delta;
             if (desplazamientoActual >= desplazamientoMaximo) {
                 desplazamientoActual = desplazamientoMaximo;
                 tiempoAbierta = 0f;
-                estado = 2; 
+                estado = Estado.ABIERTA;
             }
             aplicarDesplazamiento();
 
-        } else if (estado == 2 && temporal) { 
+        } else if (estado == Estado.ABIERTA && temporal) {
             tiempoAbierta += delta;
             if (tiempoAbierta >= DURACION_ABIERTA) {
                 tiempoAbierta = 0f;
-                estado = 3;
+                estado = Estado.CERRANDO;
             }
 
-        } else if (estado == 3 && temporal) { 
+        } else if (estado == Estado.CERRANDO && temporal) {
             desplazamientoActual -= velocidad * delta;
             if (desplazamientoActual <= 0f) {
                 desplazamientoActual = 0f;
-                estado = 0;
+                estado = Estado.CERRADA;
             }
             aplicarDesplazamiento();
         }
@@ -85,11 +92,11 @@ public class Puerta {
     }
 
     public boolean estaCerrada() {
-        return estado == 0;
+        return estado == Estado.CERRADA;
     }
 
     public boolean bloqueaPaso() {
-        return estado != 2;
+        return estado != Estado.ABIERTA;
     }
 
     public Rectangle getHitbox() {
