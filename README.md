@@ -52,5 +52,7 @@ https://youtu.be/t5v-8ZPyPto
 
 ## SPEEDRUNS de los niveles:
 NIVEL CANTINA: https://www.twitch.tv/galodetod0/clip/GoldenFuriousChoughDoubleRainbow-MBVEfpx9lOj-ZC0X?range=7d
+
 NIVEL LABORATORIO "A": https://www.twitch.tv/galodetod0/clip/AnimatedSmokyHummingbirdBloodTrail-ZLbWIftsGRUAGSck
+
 NIVEL ESCENARIO: https://www.twitch.tv/galodetod0/clip/HyperBusyDogDxCat-Md2m81_uJtM4uyIs
